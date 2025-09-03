@@ -1,0 +1,58 @@
+/* You can add global styles to this file, and also import other style files */
+:root{
+    --color-head:#000000;
+    --color-fh:#ffffff;
+    --font-size-h:1.5rem;
+
+    --color-f1_3:#bec1c3;
+    --color-ff1_3:black;
+
+    --color-central:#045795;
+    --color-central:white;
+}
+
+.tittle{
+    color:#ff4900;
+    font-size :2rem;
+}
+
+.p1{
+    font-size:1rem;
+    color:#0093ff;
+}
+
+.p2{
+    font-size: 12px;
+    color: #c500ff;
+}
+
+.head-table{
+    color:#ffffff;
+    background-color: #000000;
+    font-size: 1.5rem;
+}
+
+.fila_1-3{
+    background-color: #bec1c3;
+    color:black;
+    font-size: 1.5rem;
+}
+
+.fila-central{
+    background-color: #045795;
+    color:white;
+    font-size: 1.5rem;
+}
+
+.links{
+    color:#001bff;
+    font-weight: bold;
+    text-decoration: none;
+}
+.links:visited{
+    color:#4caf50;
+}
+.links:hover{
+    color:#ff6600;
+    text-decoration: underline;
+}

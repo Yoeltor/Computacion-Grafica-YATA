@@ -1,0 +1,19 @@
+/* Variables de estilo locales
+*/
+
+:root{
+    --color-primario:#ffffff;
+    --color-fondos: #aaaa02;
+    --color-2:#73a969;
+    --color-3:#1DB800;
+    --border-radius-1: .25rem;
+    --font-size: 1rem;
+    --font-family: 'Roboto',sanz-serif;
+
+}
+
+
+h1{
+    font-size: var(--font-size);
+    color:black;
+}
