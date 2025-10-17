@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html>
+<!-- Logo + Input -->
+<div style="display:flex; justify-content: space-between; align-items: center; padding: 10px;">
+  <p-image src="assets/logo.png" alt="Logo" width="120"></p-image>
+
+  <div>
+    <label for="input">Over Label</label>
+    <input id="input" type="text" pInputText />
+    <button pButton type="button" label="Submit" class="p-button-warning"></button>
+  </div>
+</div>
+
+<!-- Menú -->
+<p-menubar [model]="items"></p-menubar>
+
+<!-- Imagen principal -->
+<p-image src="assets/portada.jpg" alt="Imagen principal" width="100%" [preview]="true"></p-image>
+
+<!-- Cards de servicios -->
+<div class="p-grid" style="margin:20px;">
+  <div class="p-col-12 p-md-4">
+    <p-card header="Desarrollo a la medida" subheader="Software personalizado">
+      <p>Construcción de software adaptado a tus necesidades.</p>
+      <button pButton label="Conocer más +" class="p-button-warning"></button>
+    </p-card>
+  </div>
+
+  <div class="p-col-12 p-md-4">
+    <p-card header="Desarrollo móvil" subheader="Aplicaciones iOS y Android">
+      <p>Aplicaciones móviles nativas e híbridas de alto rendimiento.</p>
+      <button pButton label="Conocer más +" class="p-button-warning"></button>
+    </p-card>
+  </div>
+
+  <div class="p-col-12 p-md-4">
+    <p-card header="Soporte a aplicaciones" subheader="Mantenimiento y mejora">
+      <p>Brindamos soporte y mejoras a tus sistemas actuales.</p>
+      <button pButton label="Conocer más +" class="p-button-warning"></button>
+    </p-card>
+  </div>
+</div>
+
+<!-- Accordion -->
+<p-accordion>
+  <p-accordionTab header="Desarrollo a la medida">
+    Construcción de software único y adaptado a cada empresa.
+  </p-accordionTab>
+  <p-accordionTab header="Desarrollo móvil">
+    Aplicaciones móviles multiplataforma eficientes y modernas.
+  </p-accordionTab>
+  <p-accordionTab header="Soporte a aplicaciones">
+    Servicios de mantenimiento, optimización y resolución de problemas.
+  </p-accordionTab>
+</p-accordion>
+
+
+</html>

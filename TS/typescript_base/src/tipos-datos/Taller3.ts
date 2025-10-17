@@ -66,6 +66,8 @@ interface Movie{
     reproducir():string;
 }
 
+
+
 const pelicula:Movie = {
     titulo: 'Avengers: Endgame',
     director: 'Anthony y Joe Russo',
